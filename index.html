@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<title>Sirf tumhare liye 💞</title>
+<meta name="claude:search" content="A romantic multi-page love website in Hinglish with a bottom tab bar: a home page, flip cards of reasons I love you, a love story timeline, a typewriter love letter, tap-to-seal promises and a scratch card surprise. Soft blush-pink glass design with floating petals, like a Valentine or proposal microsite.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500;600&display=swap">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);
+--bg1:#fff0f5;--bg2:#ffd3e2;--bg3:#ffb3cf;--card:rgba(255,255,255,.66);--bd:rgba(255,255,255,.9);--ink:#4a1630;--soft:#85405e;--a:#e8447f;--a2:#ff8fb1;--sh:rgba(232,68,127,.25)}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg1:#1d0a14;--bg2:#32102a;--bg3:#4a1636;--card:rgba(255,255,255,.08);--bd:rgba(255,255,255,.16);--ink:#ffeaf1;--soft:#f0b3c9;--a:#ff5c93;--a2:#ff9cbb;--sh:rgba(255,92,147,.3)}}
+:root[data-theme="dark"]{--bg1:#1d0a14;--bg2:#32102a;--bg3:#4a1636;--card:rgba(255,255,255,.08);--bd:rgba(255,255,255,.16);--ink:#ffeaf1;--soft:#f0b3c9;--a:#ff5c93;--a2:#ff9cbb;--sh:rgba(255,92,147,.3)}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;min-height:100vh;font-family:"Poppins",system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:linear-gradient(160deg,var(--bg1),var(--bg2) 55%,var(--bg3));background-attachment:fixed;overflow-x:hidden}
+.blob{position:fixed;border-radius:50%;filter:blur(70px);opacity:.5;z-index:0;animation:drift 14s ease-in-out infinite alternate;pointer-events:none}
+.b1{width:300px;height:300px;background:var(--a2);top:-80px;left:-80px}.b2{width:340px;height:340px;background:#ffc2a8;bottom:-110px;right:-90px;animation-delay:-5s}
+@keyframes drift{to{transform:translate(40px,30px) scale(1.15)}}
+main{position:relative;z-index:2;max-width:520px;margin:0 auto;padding:26px 18px calc(110px + env(safe-area-inset-bottom,0px));min-height:100vh}
+.pg{animation:rise .7s cubic-bezier(.2,.8,.2,1)}
+@keyframes rise{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.script{font-family:"Great Vibes","Brush Script MT",cursive;font-size:46px;line-height:1.1;margin:0 0 6px;background:linear-gradient(135deg,var(--a),var(--a2));-webkit-background-clip:text;background-clip:text;color:transparent;text-align:center}
+.tag{font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:var(--soft);font-weight:500;text-align:center;margin:0 0 18px}
+.glass{background:var(--card);border:1px solid var(--bd);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border-radius:28px;padding:26px 22px;box-shadow:0 18px 50px var(--sh)}
+p{margin:0}.soft{color:var(--soft);font-weight:300;line-height:1.8;font-size:16px}
+b{font-weight:500;color:var(--ink)}
+.btn{font:inherit;font-weight:500;font-size:15px;border:0;border-radius:999px;padding:14px 30px;cursor:pointer;color:#fff;background:linear-gradient(135deg,var(--a),var(--a2));box-shadow:0 10px 24px var(--sh);transition:transform .2s;text-decoration:none;display:inline-block}
+.btn:active{transform:scale(.95)}.btn.ghost{background:transparent;color:var(--soft);box-shadow:none;border:1px solid var(--bd)}
+.c{text-align:center}.mt{margin-top:22px}.row{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+/* hero */
+.hero{display:flex;flex-direction:column;align-items:center;gap:22px;text-align:center;padding-top:7vh}
+.heart{width:110px;height:110px;animation:beat 1.3s infinite;filter:drop-shadow(0 12px 22px var(--sh))}
+@keyframes beat{0%,100%{transform:scale(1)}20%{transform:scale(1.16)}40%{transform:scale(1)}60%{transform:scale(1.1)}}
+.hero h1{font-family:"Great Vibes",cursive;font-size:60px;margin:0;line-height:1.05;background:linear-gradient(135deg,var(--a),var(--a2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;width:100%}
+.tile{background:var(--card);border:1px solid var(--bd);border-radius:22px;padding:18px 12px;text-align:center;text-decoration:none;color:var(--ink);font-weight:500;font-size:14px;box-shadow:0 8px 24px var(--sh);transition:transform .2s}
+.tile:active{transform:scale(.95)}.tile span{display:block;font-size:30px;margin-bottom:6px}
+/* flip */
+.fg{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.fc{perspective:800px;height:150px;cursor:pointer}
+.fi{position:relative;width:100%;height:100%;transition:transform .7s;transform-style:preserve-3d}
+.fc.on .fi{transform:rotateY(180deg)}
+.ff,.fb{position:absolute;inset:0;border-radius:22px;backface-visibility:hidden;-webkit-backface-visibility:hidden;display:flex;align-items:center;justify-content:center;text-align:center;padding:14px;font-size:14px;line-height:1.5}
+.ff{background:linear-gradient(135deg,var(--a),var(--a2));color:#fff;font-family:"Great Vibes",cursive;font-size:30px;box-shadow:0 10px 24px var(--sh)}
+.fb{background:var(--card);border:1px solid var(--bd);transform:rotateY(180deg);color:var(--ink);backdrop-filter:blur(14px)}
+/* timeline */
+.tl{position:relative;padding-left:34px}
+.tl:before{content:"";position:absolute;left:11px;top:6px;bottom:6px;width:2px;background:linear-gradient(var(--a),var(--a2),transparent)}
+.ev{position:relative;margin-bottom:18px;opacity:0;transform:translateY(20px);animation:rise .7s forwards}
+.ev:before{content:"💗";position:absolute;left:-34px;top:2px;font-size:18px}
+.ev h3{margin:0 0 4px;font-family:"Great Vibes",cursive;font-size:30px;color:var(--a);font-weight:400}
+/* letter */
+.paper{background:#fffdf9;color:#4a3340;border-radius:8px;padding:30px 24px;box-shadow:0 18px 44px var(--sh);font-size:16.5px;line-height:1.95;min-height:300px;transform:rotate(-.6deg);background-image:repeating-linear-gradient(transparent 0 31px,#f3e3ea 31px 32px)}
+.paper .sg{font-family:"Great Vibes",cursive;font-size:34px;color:#e8447f;margin-top:10px}
+.caret{display:inline-block;width:2px;height:1em;background:var(--a);margin-left:2px;vertical-align:-2px;animation:bl 1s steps(2) infinite}
+@keyframes bl{50%{opacity:0}}
+/* promises */
+.pr{display:flex;gap:14px;align-items:center;padding:16px 18px;margin-bottom:12px;cursor:pointer;transition:.3s;text-align:left}
+.pr .ck{flex:none;width:34px;height:34px;border-radius:50%;border:2px solid var(--a2);display:flex;align-items:center;justify-content:center;font-size:18px;transition:.3s}
+.pr.on{background:linear-gradient(135deg,var(--a),var(--a2));color:#fff}.pr.on .ck{background:#fff;border-color:#fff}
+.pr.on .soft{color:#fff}
+.meter{height:12px;border-radius:99px;background:var(--bd);overflow:hidden;margin:14px 0 6px}.meter i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--a),var(--a2));transition:width 1.6s cubic-bezier(.2,.8,.2,1)}
+/* scratch */
+.sc{position:relative;width:100%;height:190px;border-radius:22px;overflow:hidden;box-shadow:0 14px 34px var(--sh)}
+.sc .u{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;background:#fffafc;color:#4a1630;text-align:center;padding:14px}
+.sc .u .script{font-size:38px;margin:0}
+.sc canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:crosshair}
+/* nav */
+nav{position:fixed;left:0;right:0;bottom:0;z-index:20;display:flex;justify-content:center;padding:0 12px calc(10px + env(safe-area-inset-bottom,0px))}
+nav .in{display:flex;gap:2px;background:var(--card);border:1px solid var(--bd);backdrop-filter:blur(22px);-webkit-backdrop-filter:blur(22px);border-radius:999px;padding:6px;box-shadow:0 12px 40px var(--sh);max-width:520px;width:100%}
+nav a{flex:1;text-align:center;text-decoration:none;color:var(--soft);font-size:10.5px;font-weight:500;padding:7px 2px;border-radius:999px;transition:.3s}
+nav a span{display:block;font-size:19px;line-height:1.1}
+nav a.on{background:linear-gradient(135deg,var(--a),var(--a2));color:#fff;box-shadow:0 6px 16px var(--sh)}
+.pl-g{display:grid;grid-template-columns:1fr 1fr;gap:16px 12px}
+.pl{background:#fffdf9;border-radius:6px;padding:9px 9px 8px;box-shadow:0 12px 28px var(--sh);position:relative;transform:rotate(-2deg);cursor:pointer;color:#4a1630;transition:transform .3s}
+.pl:nth-child(even){transform:rotate(2.2deg)}.pl:active{transform:scale(.97)}
+.pl .im{aspect-ratio:1/1;width:100%;object-fit:cover;display:block;background:linear-gradient(135deg,#ffe0eb,#ffc2d6);border-radius:3px}
+.pl .ph{aspect-ratio:1/1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;background:linear-gradient(135deg,#ffe8f0,#ffd0e0);border-radius:3px;font-size:34px;text-align:center;color:#85405e}
+.pl .ph small{font-size:11px;font-weight:400;padding:0 6px}
+.pl .cp{font-family:"Great Vibes",cursive;font-size:22px;text-align:center;margin-top:6px;line-height:1.1;min-height:26px}
+.pl .x{position:absolute;top:-8px;right:-8px;width:28px;height:28px;border-radius:50%;border:0;background:var(--a);color:#fff;font-size:14px;display:none;cursor:pointer}
+.own .pl .x{display:block}
+.pb{position:absolute;left:50%;top:calc(50% - 10px);transform:translate(-50%,-50%);width:46px;height:46px;border-radius:50%;background:rgba(232,68,127,.85);color:#fff;display:flex;align-items:center;justify-content:center;font-size:18px;pointer-events:none}
+.up{margin-top:22px;display:none}.own+.up,.up.show{display:block}
+.inp{width:100%;font:inherit;font-size:15px;padding:13px 16px;border-radius:999px;border:1px solid var(--bd);background:var(--card);color:var(--ink);outline:0;margin-bottom:12px}
+.lb{position:fixed;inset:0;z-index:50;background:rgba(30,5,18,.88);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:20px}
+.lb video{max-width:100%;max-height:78vh;border-radius:10px}.lb img{max-width:100%;max-height:78vh;border-radius:10px}.lb p{font-family:"Great Vibes",cursive;font-size:32px;color:#ffd6e5}
+.avatar{width:128px;height:128px;border-radius:50%;object-fit:cover;border:5px solid #fff;box-shadow:0 14px 30px var(--sh)}
+.fx{position:fixed;z-index:1;pointer-events:none;animation:fall linear forwards}
+@keyframes fall{to{transform:translate(var(--dx),115vh) rotate(var(--r));opacity:.2}}
+.fx.up{bottom:-40px;top:auto;animation-name:upw}
+@keyframes upw{to{transform:translate(var(--dx),-120vh);opacity:0}}
+@media (prefers-reduced-motion:reduce){.blob,.heart{animation:none}}
+</style>
+</head>
+<body>
+<div class="blob b1"></div><div class="blob b2"></div>
+<main id="m"></main>
+<nav><div class="in" id="nv"></div></nav>
+<script>
+var ST={photos:[]};
+var HEART='<svg class="heart" viewBox="0 0 32 29"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff8fb1"/><stop offset="1" stop-color="#e8447f"/></linearGradient></defs><path fill="url(#g)" d="M23.6 0c-3.4 0-5.8 1.9-7.6 4.5C14.2 1.9 11.8 0 8.4 0 3.7 0 0 3.6 0 8.3c0 7.5 8.6 13 14.3 19.6.8.9 2.6.9 3.4 0C23.4 21.3 32 15.800 32 8.3 32 3.600 28.300 0 23.600 0z"/></svg>';
+var TABS=[["home","🏡","Home"],["wajah","💝","Wajah"],["kahani","📖","Kahani"],["yaadein","📸","Yaadein"],["chitthi","💌","Chitthi"],["waade","🤞","Waade"],["surprise","🎁","Surprise"]];
+var tm;
+function nav(cur){document.getElementById("nv").innerHTML=TABS.map(function(t){return'<a href="#'+t[0]+'" class="'+(t[0]==cur?"on":"")+'"><span>'+t[1]+'</span>'+t[2]+'</a>'}).join("")}
+var P={};
+P.home=function(){return'<div class="pg hero"><p class="tag" style="margin:0">Buggu ki taraf se</p>'+(ST.photos.filter(function(p){return p.t!="v"}).length?'<img class="avatar" src="photos/'+ST.photos.filter(function(p){return p.t!="v"})[0].f+'" alt="">':HEART)+'<h1>Meri Duggu,<br>tumhare naam ye ghar</h1><p class="soft">Ye ek chhota sa corner hai jo maine sirf tumhare liye banaya. Neeche se kuch bhi kholo, koi jaldi nahi hai.</p><div class="grid">'+TABS.slice(1).map(function(t){return'<a class="tile" href="#'+t[0]+'"><span>'+t[1]+'</span>'+({wajah:"Tumhe kyun chahta hoon",kahani:"Hamari kahani",yaadein:"Hamari photos",chitthi:"Ek chitthi",waade:"Mere waade",surprise:"Ek surprise"})[t[0]]+'</a>'}).join("")+'</div><p class="tag" style="margin:6px 0 0">Buggu ❤ Duggu</p></div>'};
+var W=[["Teri hansi","Jab tum hansti ho, mera poora din ban jaata hai."],["Teri parwah","Tum dusron ka kitna khayal rakhti ho, wo mujhe bahut pasand hai."],["Teri aankhein","Unmein khone ka mann karta hai, sach mein."],["Teri baatein","Tumse baat karte waqt time ka pata hi nahi chalta."],["Teri simplicity","Tum jaisi ho, waisi hi sabse sundar ho."],["Tera saath","Tum saath ho to mushkil bhi aasaan lagti hai."],["Teri strength","Tum jitna sochti ho usse kahin zyada strong ho."],["Bas tum","Kisi wajah ki zaroorat nahi, tum ho, bas isliye."]];
+P.wajah=function(){return'<div class="pg"><h1 class="script">Tumhe kyun chahta hoon</h1><p class="tag">Card pe tap karo</p><div class="fg">'+W.map(function(w,i){return'<div class="fc" onclick="this.classList.toggle(\'on\')"><div class="fi"><div class="ff">'+w[0]+'</div><div class="fb">'+w[1]+'</div></div></div>'}).join("")+'</div></div>'};
+var K=[["Pehli mulaqat","Wo din jab hum pehli baar mile. Mujhe nahi pata tha ki ek chhoti si baat meri life itni badal degi."],["Pehli baat","Wo pehli baatein jo kabhi khatam nahi hui. Raat ko der tak, bina kisi wajah ke."],["Hamari yaadein","Wo hansi, wo ladaiyan, wo sab pal jo ab meri sabse keemti yaadein hain."],["Aaj","Aaj bhi tum meri sabse pehli aur sabse achi soch ho."],["Kal","Kal jo bhi ho, main chahta hoon tum us kal mein bhi mere saath ho."]];
+P.kahani=function(){return'<div class="pg"><h1 class="script">Hamari kahani</h1><p class="tag">Ek ek karke</p><div class="tl">'+K.map(function(k,i){return'<div class="ev glass" style="animation-delay:'+(i*.25)+'s"><h3>'+k[0]+'</h3><p class="soft" style="font-size:15px">'+k[1]+'</p></div>'}).join("")+'</div></div>'};
+var L="Meri pyaari Duggu,<br><br>Mujhe pata hai abhi tumhari life mein bahut kuch clear nahi hai, aur is wajah se tum mujhse door jaana chahti ho. Main tumhe rokna nahi chahta, par ye bhi nahi chahta ki tum akeli sab sambhalo.<br><br>Tum jitna time chahti ho, lo. Mujhse koi jawab nahi chahiye. Bas itna jaan lo ki tum mere liye <b>kitni khaas</b> ho, aur ki main yahin hoon, bina kisi shart ke.<br><br>Jo bhi tum decide karo, tumhari khushi mere liye sabse pehle hai.";
+P.chitthi=function(){setTimeout(function(){typeL()},400);return'<div class="pg"><h1 class="script">Ek chitthi</h1><p class="tag">Dil se likhi</p><div class="paper"><div id="lt"></div><div class="sg" id="sg" style="opacity:0;transition:opacity 1s">Tumhara Buggu, hamesha 💗</div></div></div>'};
+
+P.yaadein=function(){setTimeout(initUp,60);var ph=ST.photos,h='';
+ if(ph.length){h=ph.map(function(p,i){return'<div class="pl" data-i="'+i+'"><button class="x" data-d="'+i+'">✕</button>'+(p.t=="v"?'<video class="im" src="photos/'+p.f+'#t=0.1" muted playsinline preload="metadata"></video><span class="pb">▶</span>':'<img class="im" src="photos/'+p.f+'" alt="" loading="lazy">')+'<div class="cp"></div></div>'}).join("")}
+ else{["Humari pehli photo","Hamari favourite yaad","Humari hansi","Aur bahut saari…"].forEach(function(t){h+='<div class="pl"><div class="ph">📷<small>'+t+'</small></div></div>'})}
+ return'<div class="pg"><h1 class="script">Buggu &amp; Duggu</h1><p class="tag">Hamari yaadein</p><div class="pl-g" id="pg">'+h+'</div><div class="up glass" id="up"><p class="soft c" style="font-size:14px;margin-bottom:12px">Buggu, yahan se apni photos aur videos add karo 📸</p><input class="inp" id="cap" maxlength="40" placeholder="Photo ka caption (optional)"><input type="file" id="fl" accept="image/*,video/*" multiple style="display:none"><button class="btn" id="ab" style="width:100%">+ Photo / Video add karo</button><p class="tag" id="us" style="margin:12px 0 0"></p></div></div>'};
+function lightbox(i){var p=ST.photos[i];if(!p)return;var d=document.createElement("div");d.className="lb";d.innerHTML=(p.t=="v"?'<video src="photos/'+p.f+'" controls autoplay playsinline></video>':'<img src="photos/'+p.f+'" alt="">')+'<p></p>';d.querySelector("p").textContent=p.c||"";d.onclick=function(e){if(e.target.tagName!="VIDEO")d.remove()};document.body.appendChild(d)}
+async function initUp(){var g=document.getElementById("pg");if(!g)return;
+ g.onclick=function(e){var x=e.target.closest(".x");if(x){var n=+x.dataset.d;if(x.dataset.s){ST.photos.splice(n,1);document.getElementById("us").textContent="Hata raha hoon…";saveState().catch(function(){});return}x.dataset.s=1;x.textContent="?";x.style.display="block";setTimeout(function(){x.dataset.s="";x.textContent="✕"},2500);return}var p=e.target.closest(".pl[data-i]");if(p)lightbox(+p.dataset.i)};
+ ST.photos.forEach(function(p,i){var c=g.querySelectorAll(".pl[data-i] .cp")[i];if(c)c.textContent=p.c||""});
+ }
+function typeL(){var el=document.getElementById("lt");if(!el)return;var f=[],ps=L.split(/(<[^>]+>)/);ps.forEach(function(p){if(!p)return;if(p[0]=="<")f.push({t:p});else for(var x=0;x<p.length;x++)f.push({c:p[x]})});var n=0;clearInterval(tm);
+ tm=setInterval(function(){if(!document.getElementById("lt")){clearInterval(tm);return}n+=2;var s="",o=0;for(var q=0;q<Math.min(n,f.length);q++){var z=f[q];if(z.t){s+=z.t;if(z.t=="<b>")o=1;if(z.t=="</b>")o=0}else s+=z.c}if(o)s+="</b>";el.innerHTML=s+(n<f.length?'<span class="caret"></span>':"");if(n>=f.length){clearInterval(tm);var g=document.getElementById("sg");g&&(g.style.opacity=1)}},24)}
+var V=["Tumhari baat hamesha dhyaan se sununga","Tumhe kabhi akela feel nahi hone dunga","Tumhare sapnon ki izzat karunga","Tumhe space aur time dunga, jab bhi chahiye","Chhoti-chhoti cheezon mein bhi tumhe yaad rakhunga","Aur kabhi tumhara saath nahi chhodunga"];
+var done=[];
+P.waade=function(){done=[];return'<div class="pg"><h1 class="script">Mere waade</h1><p class="tag">Tap karke seal karo</p>'+V.map(function(v,i){return'<div class="glass pr" id="pr'+i+'" onclick="seal('+i+')"><div class="ck"></div><p class="soft" style="font-size:15px;line-height:1.5">'+v+'</p></div>'}).join("")+'<div class="meter"><i id="mt"></i></div><p class="tag" id="mc" style="margin:0">0 / '+V.length+' waade</p></div>'};
+function seal(i){var e=document.getElementById("pr"+i);if(done.indexOf(i)>-1)return;done.push(i);e.classList.add("on");e.querySelector(".ck").textContent="💗";fx(5);
+ document.getElementById("mt").style.width=(done.length/V.length*100)+"%";document.getElementById("mc").textContent=done.length+" / "+V.length+" waade"+(done.length==V.length?" · Sab pakke! 🥰":"");if(done.length==V.length){fx(30,1)}}
+P.surprise=function(){setTimeout(scratch,50);return'<div class="pg"><h1 class="script">Ek surprise</h1><p class="tag">Ungli se ragdo ✨</p><div class="sc" id="sc"><div class="u"><h2 class="script">Main yahin hoon</h2><p style="font-size:14px;line-height:1.6;color:#85405e;font-weight:300">Tum jab bhi ready ho, jo bhi decide karo,<br>mera pyaar waisa hi rahega.</p></div><canvas id="cv"></canvas></div><div class="glass c mt"><p class="soft" style="font-size:15px">Mere pyaar ka meter:</p><div class="meter"><i id="lv"></i></div><p class="tag" id="lt2" style="margin:0 0 14px">Dabao ↓</p><button class="btn" id="mb">Meter dekho</button></div><div class="row mt"><a class="btn" href="#home">Wapas ghar 🏡</a></div></div>'};
+function scratch(){var cv=document.getElementById("cv");if(!cv)return;var r=cv.getBoundingClientRect(),d=window.devicePixelRatio||1;cv.width=r.width*d;cv.height=r.height*d;var x=cv.getContext("2d");x.scale(d,d);
+ var g=x.createLinearGradient(0,0,r.width,r.height);g.addColorStop(0,"#ff8fb1");g.addColorStop(1,"#e8447f");x.fillStyle=g;x.fillRect(0,0,r.width,r.height);x.fillStyle="#fff";x.font="500 18px Poppins,sans-serif";x.textAlign="center";x.fillText("Yahan ragdo ✨",r.width/2,r.height/2+6);
+ var dn=false,cnt=0,ok=false;function er(e){if(!dn||ok)return;var b=cv.getBoundingClientRect();var px=(e.clientX-b.left),py=(e.clientY-b.top);x.globalCompositeOperation="destination-out";x.beginPath();x.arc(px,py,24,0,7);x.fill();cnt++;
+  if(cnt%12==0){var im=x.getImageData(0,0,cv.width,cv.height).data,z=0,t=0;for(var k=3;k<im.length;k+=160){t++;if(im[k]<30)z++}if(z/t>.45){ok=true;cv.style.transition="opacity .8s";cv.style.opacity=0;fx(30,1)}}}
+ cv.onpointerdown=function(e){dn=true;cv.setPointerCapture(e.pointerId);er(e)};cv.onpointermove=er;cv.onpointerup=function(){dn=false};
+ document.getElementById("mb").onclick=function(){var l=document.getElementById("lv"),t=document.getElementById("lt2");l.style.width="100%";t.textContent="Calculating…";setTimeout(function(){t.textContent="∞  (meter hi fat gaya 😄)";fx(18,1)},1700)}}
+function fx(n,up){var a=["💗","💖","💕","🌸","🌷","✨"];for(var k=0;k<n;k++){var d=document.createElement("div");d.className="fx"+(up?" up":"");d.textContent=a[Math.floor(Math.random()*a.length)];d.style.left=Math.random()*100+"vw";if(!up)d.style.top="-30px";d.style.fontSize=(14+Math.random()*20)+"px";d.style.setProperty("--dx",(Math.random()*120-60)+"px");d.style.setProperty("--r",(Math.random()*400-200)+"deg");d.style.animationDuration=(4+Math.random()*5)+"s";d.style.animationDelay=Math.random()*1.2+"s";document.body.appendChild(d);(function(x){setTimeout(function(){x.remove()},11000)})(d)}}
+function route(){var h=(location.hash||"#home").slice(1);if(!P[h])h="home";clearInterval(tm);nav(h);document.getElementById("m").innerHTML=P[h]();scrollTo(0,0);fx(6)}
+addEventListener("hashchange",route);fetch("photos.json").then(function(r){return r.json()}).then(function(j){ST.photos=j.photos||[]}).catch(function(){}).then(route);setInterval(function(){fx(1)},2600);
+</script>
+</body>
+</html>
